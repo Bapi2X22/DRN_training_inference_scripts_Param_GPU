@@ -1,0 +1,38 @@
+# Ignore ROOT files
+*.root
+
+# Ignore Parquet files
+*.parquet
+
+# Ignore image files
+*.png
+
+# Ignore PDF files
+*.pdf
+
+# Ignore CSV files
+*.csv
+
+*.tar
+
+*.tar.xz
+
+*.log
+
+*.pl
+
+*.pickle
+
+*.pt
+
+*.npy
+
+*.npz
+
+*.log
+
+*.tar
+
+*.pth.tar
+
+*.pkl
